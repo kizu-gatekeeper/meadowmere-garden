@@ -302,11 +302,14 @@ export function render(ctx, state) {
   ctx.fillText('🌻 Meadowmere Garden', 16, 30);
   coin(ctx, 312, 30, 13);
   ctx.font = 'bold 20px system-ui, sans-serif';
+  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
   ctx.fillText(`${state.coins}`, 332, 30);
   ctx.font = '15px system-ui, sans-serif';
   ctx.fillStyle = '#ffe9a8';
+  ctx.textAlign = 'left';
   ctx.fillText(`Day ${state.day} of ${TOTAL_DAYS}  •  ${season.name} ${dayInSeason(state.day)}/${SEASON_DAYS}`, 392, 30);
   ctx.fillStyle = '#bfe8c0';
+  ctx.textAlign = 'left';
   ctx.fillText(`Goal: earn ${GOAL_COINS}¢  •  earned ${state.earned}¢`, 672, 30);
   // Sound toggle.
   ctx.fillStyle = '#fff8e7';
